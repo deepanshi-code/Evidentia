@@ -35,8 +35,18 @@ Evidentia/
 
 ## Setup
 
-Coming soon.
+**Frontend** (requires Node.js 20 or later):
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000.
+
+**Backend:** coming soon.
 
 ## Status
 
-Week 1 of 10: project brief and repository structure. Built during the TBI-GEU AI-Assisted Full Stack Web Development internship.
+Week 2 of 10: wireframes and frontend skeleton (Navbar, Hero, Card and Footer components, 4 page routes). Built during the TBI-GEU AI-Assisted Full Stack Web Development internship.
